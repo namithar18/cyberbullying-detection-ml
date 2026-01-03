@@ -1,0 +1,16 @@
+# Data files
+*.csv
+*.zip
+
+# Model files
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
